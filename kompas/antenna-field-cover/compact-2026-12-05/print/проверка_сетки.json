@@ -1,0 +1,158 @@
+[
+  {
+    "file": "Секция_1_1_1.stl",
+    "triangles": 528,
+    "bounds_mm": [
+      134.6,
+      134.6,
+      178.333
+    ],
+    "orientation": "торцом",
+    "edge_multiplicity": {
+      "2": 792
+    }
+  },
+  {
+    "file": "Секция_1_1_2.stl",
+    "triangles": 280,
+    "bounds_mm": [
+      134.6,
+      126.6,
+      178.333
+    ],
+    "orientation": "торцом",
+    "edge_multiplicity": {
+      "2": 420
+    }
+  },
+  {
+    "file": "Секция_1_2_1.stl",
+    "triangles": 760,
+    "bounds_mm": [
+      126.6,
+      134.6,
+      178.333
+    ],
+    "orientation": "торцом",
+    "edge_multiplicity": {
+      "2": 1140
+    }
+  },
+  {
+    "file": "Секция_1_2_2.stl",
+    "triangles": 508,
+    "bounds_mm": [
+      126.6,
+      126.6,
+      178.333
+    ],
+    "orientation": "торцом",
+    "edge_multiplicity": {
+      "2": 762
+    }
+  },
+  {
+    "file": "Секция_2_1_1.stl",
+    "triangles": 332,
+    "bounds_mm": [
+      192.333,
+      134.6,
+      134.6
+    ],
+    "orientation": "наружной стенкой",
+    "edge_multiplicity": {
+      "2": 498
+    }
+  },
+  {
+    "file": "Секция_2_1_2.stl",
+    "triangles": 340,
+    "bounds_mm": [
+      192.333,
+      134.6,
+      126.6
+    ],
+    "orientation": "наружной стенкой",
+    "edge_multiplicity": {
+      "2": 510
+    }
+  },
+  {
+    "file": "Секция_2_2_1.stl",
+    "triangles": 340,
+    "bounds_mm": [
+      192.333,
+      126.6,
+      134.6
+    ],
+    "orientation": "наружной стенкой",
+    "edge_multiplicity": {
+      "2": 510
+    }
+  },
+  {
+    "file": "Секция_2_2_2.stl",
+    "triangles": 348,
+    "bounds_mm": [
+      192.333,
+      126.6,
+      126.6
+    ],
+    "orientation": "наружной стенкой",
+    "edge_multiplicity": {
+      "2": 522
+    }
+  },
+  {
+    "file": "Секция_3_1_1.stl",
+    "triangles": 348,
+    "bounds_mm": [
+      176.333,
+      134.6,
+      134.6
+    ],
+    "orientation": "наружной стенкой",
+    "edge_multiplicity": {
+      "2": 522
+    }
+  },
+  {
+    "file": "Секция_3_1_2.stl",
+    "triangles": 344,
+    "bounds_mm": [
+      176.333,
+      134.6,
+      126.6
+    ],
+    "orientation": "наружной стенкой",
+    "edge_multiplicity": {
+      "2": 516
+    }
+  },
+  {
+    "file": "Секция_3_2_1.stl",
+    "triangles": 344,
+    "bounds_mm": [
+      176.333,
+      126.6,
+      134.6
+    ],
+    "orientation": "наружной стенкой",
+    "edge_multiplicity": {
+      "2": 516
+    }
+  },
+  {
+    "file": "Секция_3_2_2.stl",
+    "triangles": 340,
+    "bounds_mm": [
+      176.333,
+      126.6,
+      126.6
+    ],
+    "orientation": "наружной стенкой",
+    "edge_multiplicity": {
+      "2": 510
+    }
+  }
+]
